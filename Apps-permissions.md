@@ -1,4 +1,4 @@
-You'll need special permissions to push to our apps server.
+You need special permissions to push to our apps server.
 
 ## Where is the server?
 If you're accessing it through your desktop utility, the address is `smb://legacydocroot.globe.com/web/bgapps/html/`.
