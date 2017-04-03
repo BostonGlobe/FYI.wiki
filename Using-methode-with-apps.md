@@ -1,17 +1,17 @@
 Need to pull in Methode content to your special standalone project? Have no fear! Our [apps generator](https://github.com/BostonGlobe/slush-globeapp) has the ability to easily fetch that content. However, you may find yourself needing to go into the actual Methode files to create, edit, or slot photos in with story content.
 
 Contents:
-- When to use Methode
-- Accessing Methode
-- Searching for an existing file
-- Editing a file
-- Making a new story file
-- Copying over story content
-- Searching for a topic plan 
-- Slotting photos
-- Production workflow (a step-by-step on successful edit and development flow)
-- Fetching methode in apps
-- Troubleshooting
+- [When to use Methode](#when-to-use-methode)
+- [Accessing Methode](#accessing-methode)
+- [Searching for an existing file](#searching-for-an-existing-file)
+- [Editing a file](#editing-a-file)
+- [Making a new story file](#making-a-new-story-file)
+- [Copying over story content}(#copying-over-story-content)
+- [Searching for a topic plan}(#searching-for-a-topic-plan)
+- [Slotting photos](#slotting-photos)
+- [Production workflow](#production-workflow) : a step-by-step on successful edit and development flow
+- [Fetching methode in apps](#fetching-methode-in-apps)
+- [Troubleshooting](#troubleshooting)
 
 ## When to use Methode
 Generally, we use Methode for long-forms and other special projects that are word-heavy and written like a traditional news article. It is also useful for straightforward photo essays. If your project only needs smaller chunks of organized content, use a [google doc with our fetch-google process](#). Here are some example projects that used Methode as a CMS:
@@ -40,7 +40,7 @@ The file should appear in a results box on the right of your screen. To open it,
 ![Search a file](http://i.imgur.com/y0ikATO.gif)
 
 ## Editing a file
-**Note:** If the file is open by someone else, it will be locked and only *readable* by you. You have to wait until that person is out of the file to edit. **Unless otherwise instructed, do NOT edit a file that is being prepared for print or a regular Globe article template.** You should only be [copying over that file](#) to your special apps file. Please review the [production workflow](#) for instructions.
+**Note:** If the file is open by someone else, it will be locked and only *readable* by you. You have to wait until that person is out of the file to edit. **Unless otherwise instructed, do NOT edit a file that is being prepared for print or a regular Globe article template.** You should only be [copying over that file](#copying-over-story-content) to your special apps file. Please review the [production workflow](#production-workflow) for instructions.
 
 With your file open, use the dropdown menu in the top left (just below the toolbar) that is oh-so-clearly labelled `--- None ---` and select BostonGlobe.com. This changes the *channel* you are on and give you more relevant options in your story view. **Be sure to click outside of the select dropdown before you scroll or you'll just change the channel.**
 
@@ -68,7 +68,7 @@ Name your file in the file name area (no need to add a description). The file ex
 ![Make a new story](http://i.imgur.com/N2WHHCJ.gif)
 
 ## Copying over story content
-As noted in the [production workflow](#), you should be copying over existing story content to your own special apps file. To do this, make sure you know where the original copy lives and that you've created a new file to transfer content.
+As noted in the [production workflow](#production-workflow), you should be copying over existing story content to your own special apps file. To do this, make sure you know where the original copy lives and that you've created a new file to transfer content.
 
 Open up the file with the original copy. Make sure the channel is set to BostonGlobe.com and that you're viewing tags. Scroll down to where the copy starts. Just before the first paragraph, there is an xml tag called `content`. Double-clicking that tag will select everything within the body (including any slotted photos). Copy this (`Edit > Copy` or `cmd + c`). **Be very careful not to muck with anything beyond copying in the original file.**
 
@@ -104,3 +104,5 @@ If you would like to move a photo, double-click the `inline photo` xml tag and c
 
 ![Slot an image](http://i.imgur.com/ORCalUB.gif)
 ![Slot an image](http://i.imgur.com/CQV3ZY9.gif)
+
+## Production workflow
