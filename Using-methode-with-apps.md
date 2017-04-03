@@ -14,7 +14,7 @@ Contents:
 - Troubleshooting
 
 ## When to use Methode
-Generally, we use Methode for long-forms and other special projects that are word-heavy and written like a traditional news article. It is also useful for straightforward photo-driven photo essays. If your project only needs smaller chunks of organized content, use a google doc with our fetch-google process. Here are some example projects that used Methode as a CMS:
+Generally, we use Methode for long-forms and other special projects that are word-heavy and written like a traditional news article. It is also useful for straightforward photo essays. If your project only needs smaller chunks of organized content, use a [google doc with our fetch-google process](#). Here are some example projects that used Methode as a CMS:
 - [Clash in the name of care](https://apps.bostonglobe.com/spotlight/clash-in-the-name-of-care/story/)
 - [The life and times of Strider Wolf](https://apps.bostonglobe.com/graphics/2015/11/strider/)
 - [The desperate and the dead](https://apps.bostonglobe.com/spotlight/the-desperate-and-the-dead/series/police-confrontations)
@@ -90,3 +90,17 @@ Photos can be found by clicking on those 2 tiny downward-facing chevrons directl
 If you don't know the slug name, but know what day a story is releasing (in print), you can find it in the `Topics` tab at the bottom of your window. View topics one day at a time by hitting the 1 calendar icon in the center of the topics toolbar. Then use the left and right arrows to the right to navigate through the days. Once you've found your topic, right click it and select `Edit`.
 
 ![Search for a topic](http://i.imgur.com/tAyqfPn.gif)
+
+## Slotting photos
+Photos are slotted by simply dragging and dropping into your story. You can find your photos in a topic plan or by searching for the file in Methode search.
+
+Open your story and put your cursor in the area where you would like the photo to go. Drag your photo over. Select `Insert Web Images`. A dialog box will appear asking what type of photo you would like to slot; select the `Inline Photo (Full Width) from the dropdown menu. And voila! you should have a photo slotted.
+
+You can now edit captions and credits.
+
+If you would like to delete a photo, double-click the `inline-photo` xml tag and hit delete.
+
+If you would like to move a photo, double-click the `inline photo` xml tag and cut (`Edit > Cut` or `cmd + x`) and then paste (`Edit > Paste` or `cmd + v`) in the new spot.
+
+![Slot an image](http://i.imgur.com/ORCalUB.gif)
+![Slot an image](http://i.imgur.com/CQV3ZY9.gif)
