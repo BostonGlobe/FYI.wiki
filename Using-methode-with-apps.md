@@ -64,3 +64,29 @@ Select BostonGlobe.com from the channel dropdown. Then, select the section you'd
 Make sure the `story.xml` option is selected in the Templates menu on the right. Then hit the `Create` button.
 
 Name your file in the file name area (no need to add a description). The file extension should default to `xml`, but be sure to check that it's selected. Hit the `Save As` button and a new story file with dummy copy should open up.
+
+![Make a new story](http://i.imgur.com/N2WHHCJ.gif)
+
+## Copying over story content
+As noted in the [production workflow](#), you should be copying over existing story content to your own special apps file. To do this, make sure you know where the original copy lives and that you've created a new file to transfer content.
+
+Open up the file with the original copy. Make sure the channel is set to BostonGlobe.com and that you're viewing tags. Scroll down to where the copy starts. Just before the first paragraph, there is an xml tag called `content`. Double-clicking that tag will select everything within the body (including any slotted photos). Copy this (`Edit > Copy` or `cmd + c`). **Be very careful not to muck with anything beyond copying in the original file.**
+
+Open up your new file you made. Make sure the channel is set to BostonGlobe.com and that you're viewing tags. Go to the same area that you copied from in the original file. Double-click content and paste (`Edit > Paste` or `cmd + v`). Save your file so the changes can be reflected when you fetch to your local environment again.
+
+![Copy file contents](http://i.imgur.com/ANHUhxk.gif)
+
+## Searching for a topic plan
+Many times you will only know a story slug or you may need to find the photos that have been associated with a story.
+
+To search for a topic plan, click the magnifying glass in the toolbar (like you would to search for a story file). In the New Methode query dialog box, enter the slug name in the `Containing` field and hit `Ok`. The topic plan should appear in a query box on the right and will have the `pkg` extension. Right click it and select `Edit` to open it.
+
+Stories are available under the expandable plus button.
+
+Photos can be found by clicking on those 2 tiny downward-facing chevrons directly underneath the topic description (so intuitive, right??)
+
+![Search for a topic](http://i.imgur.com/E7Oc2fk.gif)
+
+If you don't know the slug name, but know what day a story is releasing (in print), you can find it in the `Topics` tab at the bottom of your window. View topics one day at a time by hitting the 1 calendar icon in the center of the topics toolbar. Then use the left and right arrows to the right to navigate through the days. Once you've found your topic, right click it and select `Edit`.
+
+![Search for a topic](http://i.imgur.com/tAyqfPn.gif)
