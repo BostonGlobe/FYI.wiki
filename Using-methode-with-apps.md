@@ -6,10 +6,10 @@ Contents:
 - [Searching for an existing file](#searching-for-an-existing-file)
 - [Editing a file](#editing-a-file)
 - [Making a new story file](#making-a-new-story-file)
-- [Copying over story content}(#copying-over-story-content)
-- [Searching for a topic plan}(#searching-for-a-topic-plan)
+- [Copying over story content](#copying-over-story-content)
+- [Searching for a topic plan](#searching-for-a-topic-plan)
 - [Slotting photos](#slotting-photos)
-- [Production workflow](#production-workflow) : a step-by-step on successful edit and development flow
+- [Production workflow](#production-workflow): **a step-by-step on successful edit and development flow**
 - [Fetching methode in apps](#fetching-methode-in-apps)
 - [Troubleshooting](#troubleshooting)
 
@@ -106,3 +106,12 @@ If you would like to move a photo, double-click the `inline photo` xml tag and c
 ![Slot an image](http://i.imgur.com/CQV3ZY9.gif)
 
 ## Production workflow
+1. [Make a new story](#making-a-new-story-file) with a unique name (It's a good idea to prepend your files with `BGCOM` so it's not mixed up with anything else. e.g. `BGCOM-refugees.xml`). If this story has multiple parts/releases, keep the same file name with the addition of numbers at the end (e.g. `BGCOM-refugees-1.xml`, `BGCOM-refugees-2.xml`, `BGCOM-refugees-3.xml`); also be sure to save those files in the same directory. Let your copy editor on your project know the file names.
+2. [Copy over the content]((#copying-over-story-content)) from the print file into your file. **Note:** Wait until the final copy edits are finished to move the story over so your copy editor doesn't have to make adjustments in 2 files (and so you can copy over the entire body wholesale instead of only the changed parts). If you need to, use dummy copy while you're are developing your design.
+3. [Slot in any needed photos](#slotting-photos).
+4. Save your file.
+5. Close your file so the changes are reflected. If you'd like to view your xml on our prdedit server, go to `prdedit.bostonglobe.com/Page/[File Path]/[filename.xml]` (e.g. [prdedit.bostonglobe.com/Page/Boston/Content/Metro/Advance/Stories/BGCOM-lacey-5.xml](prdedit.bostonglobe.com/Page/Boston/Content/Metro/Advance/Stories/BGCOM-lacey-5.xml))
+
+## Fetching methode in apps
+To fetch
+(https://i.imgur.com/4FupKJe.png)
