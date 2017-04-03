@@ -4,12 +4,13 @@ Contents:
 - When to use Methode
 - Accessing Methode
 - Searching for an existing file
-- Searching for a topic plan
+- Editing a file
 - Making a new story file
 - Copying over story content
-- Editing a file
+- Searching for a topic plan 
 - Slotting photos
-- Production workflow
+- Production workflow (a step-by-step on successful edit and development flow)
+- Fetching methode in apps
 - Troubleshooting
 
 ## When to use Methode
@@ -37,3 +38,20 @@ The file should appear in a results box on the right of your screen. To open it,
 **Pro-tip**: If your file happens to be very old, select the `Purge` option in the `Archives` section of the new Methode query dialog box.
 
 ![Search a file](http://i.imgur.com/y0ikATO.gif)
+
+## Editing a file
+**Note:** If the file is open by someone else, it will be locked and only *readable* by you. You have to wait until that person is out of the file to edit. **Unless otherwise instructed, do NOT edit a file that is being prepared for print or a regular Globe article template.** You should only be [copying over that file](#) to your special apps file. Please review the [production workflow](#) for instructions.
+
+With your file open, use the dropdown menu in the top left (just below the toolbar) that is oh-so-clearly labelled `--- None ---` and select BostonGlobe.com. This changes the *channel* you are on and give you more relevant options in your story view. **Be sure to click outside of the select dropdown before you scroll or you'll just change the channel.**
+
+In the top menu, go click `View > Tags`. This will make all relevant xml tags (paragraph separations, subheds, etc) visible to you.
+
+You can now go forth and edit your file. Hitting enter will give you a new paragraph.
+
+To save the file, go to `File > Save` or use `cmd + s`. If you are fetching this file locally while editing, you'll need to exit the file before the new changes will show up in your next fetch.
+
+![Edit a file](http://i.imgur.com/MQcTTKU.gif)
+
+**Note:** You may see some red highlighted text in the file with the words `cq` next to it. Those are notes for copy editors so they can fact-check. Our apps fetch process automatically strips these so no need to clean the file of those.
+
+**Advanced:** If you would like to add in other XML tags to the file, you can do that through the tag window. Go to `View > Tag Window`. To insert, put your cursor in the story where you would like to insert and then double click the appropriate tag from the tag window. You will then have to update `fetch-methode` to match and replace it with an html element.
