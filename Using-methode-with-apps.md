@@ -55,3 +55,12 @@ To save the file, go to `File > Save` or use `cmd + s`. If you are fetching this
 **Note:** You may see some red highlighted text in the file with the words `cq` next to it. Those are notes for copy editors so they can fact-check. Our apps fetch process automatically strips these so no need to clean the file of those.
 
 **Advanced:** If you would like to add in other XML tags to the file, you can do that through the tag window. Go to `View > Tag Window`. To insert, put your cursor in the story where you would like to insert and then double click the appropriate tag from the tag window. You will then have to update `fetch-methode` to match and replace it with an html element.
+
+## Making a new story file
+To make a new story file, select `File > New > Story` from the Methode toolbar. A New Story dialog will appear.
+
+Select BostonGlobe.com from the channel dropdown. Then, select the section you'd like the story to live in. In the end, it doesn't really matter where it lives, but for organization purposes, try and slot it in the appropriate section.
+
+Make sure the `story.xml` option is selected in the Templates menu on the right. Then hit the `Create` button.
+
+Name your file in the file name area (no need to add a description). The file extension should default to `xml`, but be sure to check that it's selected. Hit the `Save As` button and a new story file with dummy copy should open up.
