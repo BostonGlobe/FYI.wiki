@@ -1,5 +1,6 @@
 ### Standards
 [We use Globe code standards](http://wiki.boston.com/pages/viewpage.action?pageId=28574614).
+
 **Note:** We prefer vanilla javascript to JQuery. Please only use it if absolutely necessary.
 
 ### Preprocessors
