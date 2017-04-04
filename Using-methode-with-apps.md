@@ -113,5 +113,8 @@ If you would like to move a photo, double-click the `inline photo` xml tag and c
 5. Close your file so the changes are reflected. If you'd like to view your xml on our prdedit server, go to `prdedit.bostonglobe.com/Page/[File Path]/[filename.xml]` (e.g. [prdedit.bostonglobe.com/Page/Boston/Content/Metro/Advance/Stories/BGCOM-lacey-5.xml](prdedit.bostonglobe.com/Page/Boston/Content/Metro/Advance/Stories/BGCOM-lacey-5.xml))
 
 ## Fetching methode in apps
-To fetch
-(https://i.imgur.com/4FupKJe.png)
+To fetch [use the instructions in our apps readme](https://github.com/BostonGlobe/slush-globeapp/blob/master/templates/default/README.md#methode).
+
+If you are unsure of your story's path, you can find it on the top of the toolbar of Methode when your story is open. The path for the below example would be `Boston/Content/Metro/Stories/just-testing-this.xml`
+
+![Story path](https://i.imgur.com/4FupKJe.png)
