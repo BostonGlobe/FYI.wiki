@@ -130,4 +130,8 @@ It's likely an error in the story xml. Make sure you've only copied over the sto
 When you fetched, you probably got an error that said something like `unexpected MIME type`. It is likely the image file name isn't correctly named. If there are any spaces or weird characters in the image file name, you'll need to rename the file name in Methode (or ask photo to do it).
 
 **Bad file name:** `refugees 24 inside(finalfile).jpg`
+
 **Good file name:** `refugees-24-inside-final.jpg`
+
+**I'm getting a parsing error when I try to push my apps project to prod**
+One of the most common issues with Methode is dumb quotes `' "` used in an alt tag. This will terminate your alt tag string prematurely, causing an error (which is usually only discovered when you try to push to dev and not in your local environment). Go in your Methode file, find the offending picture, and change the dumb quote to a smart quote `’ ”`
