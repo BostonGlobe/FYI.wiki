@@ -2,7 +2,7 @@
 
 * Icons: If a user needs to really know what an icon means to use it, don’t rely solely on that icon (unless it’s ubiquitous, like fb or twitter icon). Pair icons with text as much as possible. IF AN ICON IS CONTENT PUT IT INLINE IN THE HTML. Only use icons as bg elements if they’re redundant because they’re used with description text or they’re just flourishes. 
 
-* Hide decorative stuff: If an html element is just for decoration (maybe a flourishy icon or a dividing line or something), be sure to hide it from screen readers with aria-hidden=”true”
+* Hide decorative stuff: If an html element is just for decoration (maybe a flourishy icon or a dividing line or something), be sure to hide it from screen readers with `aria-hidden=”true”`
 
 * Hiding an element with CSS but the content is important? Make sure it is only visually hidden. That means no display nones. We have some handy Stylus mixins for cases like this.
 
