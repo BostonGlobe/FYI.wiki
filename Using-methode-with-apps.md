@@ -32,6 +32,8 @@ You'll see a screen with a desktop to access. You may have more than one dependi
 
 Click on the Methode app on your desktop. Your login credentials for this are the same as your Globe credentials (username is `lastname`).
 
+***
+
 ## Searching for an existing file
 To search for an existing story file, first make sure you know the file name or slug. Click on the magnifying glass in your toolbar. A dialog box will appear, prompting you to enter search credentials. In the filename field, enter the file name of your story. **Be sure to include the .xml file extension or the search will turn up empty.**
 
