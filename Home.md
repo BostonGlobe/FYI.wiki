@@ -12,6 +12,13 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Using Google Docs with Apps](using-google-docs-with-apps)
 * [Spreadsheet cron job](spreadsheet-cront-job)
 
+## Utilities and Libraries
+* [ai2html](ai2html)
+* [Image resizer](image-resizer)
+* [Shape file data](shape-file)
+
+## Tools
+
 ## Best Practices
 * [UX/UI Guidelines](ux-ui-guidelines)
 * [Performance Guidelines](performance-guidelines)
