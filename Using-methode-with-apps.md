@@ -118,3 +118,16 @@ To fetch [use the instructions in our apps readme](https://github.com/BostonGlob
 If you are unsure of your story's path, you can find it on the top of the toolbar of Methode when your story is open. The path for the below example would be `Boston/Content/Metro/Stories/just-testing-this.xml`
 
 ![Story path](https://i.imgur.com/4FupKJe.png)
+
+## Troubleshooting
+**I'm having trouble opening Methode** or **I don't see the same options in my Methode as the examples above**
+This may be a permissions issue. Fill out a JIRA ticket for OPS to resolve.
+
+**I get an error when I try and fetch methode**
+It's likely an error in the story xml. Make sure you've only copied over the story `content` tag and not the entire file. If all else fails, make a new story file and copy over again.
+
+**When I fetch a methode file with images, one or more are showing as broken in my local environment**
+When you fetched, you probably got an error that said something like `unexpected MIME type`. It is likely the image file name isn't correctly named. If there are any spaces or weird characters in the image file name, you'll need to rename the file name in Methode (or ask photo to do it).
+
+**Bad file name:** `refugees 24 inside(finalfile).jpg`
+**Good file name:** `refugees-24-inside-final.jpg`
