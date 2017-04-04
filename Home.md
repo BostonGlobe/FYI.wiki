@@ -10,7 +10,7 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Using Apps](using-apps)
 * [Using Methode with Apps](using-methode-with-apps)
 * [Using Google Docs with Apps](using-google-docs-with-apps)
-* [Spreadsheet cron job](spreadsheet-cront-job)
+* [Spreadsheet cron job](spreadsheet-cron-job)
 
 ## Utilities and Libraries
 * [ai2html](ai2html)
