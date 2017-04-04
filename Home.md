@@ -38,6 +38,8 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Responsive tile map](http://russellgoldenberg.github.io/responsive-grid-map-generator/)
 
 ## Important Repos
+* [Apps Generator](https://github.com/BostonGlobe/slush-globeapp)
+* [Globe Graphic Template](https://github.com/BostonGlobe/globe-graphic-template)
 * [Chartbuilder](https://github.com/BostonGlobe/chartbuilder)
 * [Snow totals](https://github.com/BostonGlobe/snow)
 * [Elections](https://github.com/BostonGlobe/elections-2016)
