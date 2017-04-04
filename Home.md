@@ -6,5 +6,6 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Performance Guidelines](performance-guidelines)
 * [Accessibility Guidelines](accessibility-guidelines)
 * [Editorial/Process Guidelines](editorial-process-guidelines)
-* [Code Standards](code-standards)
 * [GIF Guidelines](gif-guidelines)
+* [Code Standards](code-standards)
+* [Git workflow](git-workflow)
