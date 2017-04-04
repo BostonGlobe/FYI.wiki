@@ -1,0 +1,1 @@
+[GeoJSON files for Massachusetts and Boston (state, towns, census tracts, etc.)](https://github.com/BostonGlobe/shapefiles)
