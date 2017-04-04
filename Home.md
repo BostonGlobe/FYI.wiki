@@ -21,10 +21,10 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Responsive table](responsive-table)
 * [Responsive bar chart](responsive-bar-chart)
 * [Responsive tile map](responsive-tile-map)
-* [Chartbuilder](chartbuilder)
 
 ## Ethos and Thoughts
 * [On tooling](on-tooling)
+* [Accessibility primer](accessibility-primer)
 
 ## Best Practices
 * [UX/UI Guidelines](ux-ui-guidelines)
@@ -34,3 +34,8 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [GIF Guidelines](gif-guidelines)
 * [Code Standards](code-standards)
 * [Git workflow](git-workflow)
+
+## Important Repos
+* [Chartbuilder](https://github.com/BostonGlobe/chartbuilder)
+* [Snow totals](https://github.com/BostonGlobe/snow)
+* [Elections](https://github.com/BostonGlobe/elections-2016)
