@@ -20,6 +20,8 @@ Generally, we use Methode for long-forms and other special projects that are wor
 - [The desperate and the dead](https://apps.bostonglobe.com/spotlight/the-desperate-and-the-dead/series/police-confrontations)
 - [Iron will](https://apps.bostonglobe.com/graphics/2016/11/mountain-climber)
 
+***
+
 ## Accessing Methode
 You can access Methode through a virtual machine. Go to [xen.globe.com](http://xen.globe.com) and log in using your Globe credentials (username is `firstname.lastname`). If this is your first time accessing this site, you'll be prompted to download Citrix.
 ![Citrix login screen](https://i.imgur.com/brogw7B.png)
@@ -39,6 +41,8 @@ The file should appear in a results box on the right of your screen. To open it,
 
 ![Search a file](http://i.imgur.com/y0ikATO.gif)
 
+***
+
 ## Editing a file
 **Note:** If the file is open by someone else, it will be locked and only *readable* by you. You have to wait until that person is out of the file to edit. **Unless otherwise instructed, do NOT edit a file that is being prepared for print or a regular Globe article template.** You should only be [copying over that file](#copying-over-story-content) to your special apps file. Please review the [production workflow](#production-workflow) for instructions.
 
@@ -56,6 +60,8 @@ To save the file, go to `File > Save` or use `cmd + s`. If you are fetching this
 
 **Advanced:** If you would like to add in other XML tags to the file, you can do that through the tag window. Go to `View > Tag Window`. To insert, put your cursor in the story where you would like to insert and then double click the appropriate tag from the tag window. You will then have to update `fetch-methode` to match and replace it with an html element.
 
+***
+
 ## Making a new story file
 To make a new story file, select `File > New > Story` from the Methode toolbar. A New Story dialog will appear.
 
@@ -67,6 +73,8 @@ Name your file in the file name area (no need to add a description). The file ex
 
 ![Make a new story](http://i.imgur.com/N2WHHCJ.gif)
 
+***
+
 ## Copying over story content
 As noted in the [production workflow](#production-workflow), you should be copying over existing story content to your own special apps file. To do this, make sure you know where the original copy lives and that you've created a new file to transfer content.
 
@@ -75,6 +83,8 @@ Open up the file with the original copy. Make sure the channel is set to BostonG
 Open up your new file you made. Make sure the channel is set to BostonGlobe.com and that you're viewing tags. Go to the same area that you copied from in the original file. Double-click content and paste (`Edit > Paste` or `cmd + v`). Save your file so the changes can be reflected when you fetch to your local environment again.
 
 ![Copy file contents](http://i.imgur.com/ANHUhxk.gif)
+
+***
 
 ## Searching for a topic plan
 Many times you will only know a story slug or you may need to find the photos that have been associated with a story.
@@ -91,6 +101,8 @@ If you don't know the slug name, but know what day a story is releasing (in prin
 
 ![Search for a topic](http://i.imgur.com/tAyqfPn.gif)
 
+***
+
 ## Slotting photos
 Photos are slotted by simply dragging and dropping into your story. You can find your photos in a topic plan or by searching for the file in Methode search.
 
@@ -105,12 +117,16 @@ If you would like to move a photo, double-click the `inline photo` xml tag and c
 ![Slot an image](http://i.imgur.com/ORCalUB.gif)
 ![Slot an image](http://i.imgur.com/CQV3ZY9.gif)
 
+***
+
 ## Production workflow
 1. [Make a new story](#making-a-new-story-file) with a unique name (It's a good idea to prepend your files with `BGCOM` so it's not mixed up with anything else. e.g. `BGCOM-refugees.xml`). If this story has multiple parts/releases, keep the same file name with the addition of numbers at the end (e.g. `BGCOM-refugees-1.xml`, `BGCOM-refugees-2.xml`, `BGCOM-refugees-3.xml`); also be sure to save those files in the same directory. Let your copy editor on your project know the file names.
 2. [Copy over the content](#copying-over-story-content) from the print file into your file. **Note:** Wait until the final copy edits are finished to move the story over so your copy editor doesn't have to make adjustments in 2 files (and so you can copy over the entire body wholesale instead of only the changed parts). If you need to, use dummy copy while you're are developing your design.
 3. [Slot in any needed photos](#slotting-photos).
 4. Save your file.
 5. Close your file so the changes are reflected. If you'd like to view your xml on our prdedit server, go to `prdedit.bostonglobe.com/Page/[File Path]/[filename.xml]` (e.g. [prdedit.bostonglobe.com/Page/Boston/Content/Metro/Advance/Stories/BGCOM-lacey-5.xml](prdedit.bostonglobe.com/Page/Boston/Content/Metro/Advance/Stories/BGCOM-lacey-5.xml))
+
+***
 
 ## Fetching methode in apps
 To fetch [use the instructions in our apps readme](https://github.com/BostonGlobe/slush-globeapp/blob/master/templates/default/README.md#methode).
@@ -119,19 +135,28 @@ If you are unsure of your story's path, you can find it on the top of the toolba
 
 ![Story path](https://i.imgur.com/4FupKJe.png)
 
+***
+
 ## Troubleshooting
 **I'm having trouble opening Methode** or **I don't see the same options in my Methode as the examples above**
+
 This may be a permissions issue. Fill out a JIRA ticket for OPS to resolve.
 
+
 **I get an error when I try and fetch methode**
+
 It's likely an error in the story xml. Make sure you've only copied over the story `content` tag and not the entire file. If all else fails, make a new story file and copy over again.
 
+
 **When I fetch a methode file with images, one or more are showing as broken in my local environment**
+
 When you fetched, you probably got an error that said something like `unexpected MIME type`. It is likely the image file name isn't correctly named. If there are any spaces or weird characters in the image file name, you'll need to rename the file name in Methode (or ask photo to do it).
 
 **Bad file name:** `refugees 24 inside(finalfile).jpg`
 
 **Good file name:** `refugees-24-inside-final.jpg`
 
+
 **I'm getting a parsing error when I try to push my apps project to prod**
+
 One of the most common issues with Methode is dumb quotes `' "` used in an alt tag. This will terminate your alt tag string prematurely, causing an error (which is usually only discovered when you try to push to dev and not in your local environment). Go in your Methode file, find the offending picture, and change the dumb quote to a smart quote `’ ”`
