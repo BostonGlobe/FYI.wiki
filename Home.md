@@ -26,7 +26,8 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Spreadsheet cron job](spreadsheet-cron-job)
 
 ## Utilities and Libraries
-* [Libraries we use](libraries-we-use)
+* [Javascript libraries we use](libraries-we-use)
+* [Fonts](fonts)
 * [ai2html](ai2html)
 * [Image resizer](image-resizer)
 * [Shape file data](shape-files)
