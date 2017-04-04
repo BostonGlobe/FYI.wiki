@@ -18,6 +18,13 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Shape file data](shape-files)
 
 ## Tools
+* [Responsive table](responsive-table)
+* [Responsive bar chart](responsive-bar-chart)
+* [Responsive tile map](responsive-tile-map)
+* [Chartbuilder](chartbuilder)
+
+## Ethos and Thoughts
+* [On tooling](on-tooling)
 
 ## Best Practices
 * [UX/UI Guidelines](ux-ui-guidelines)
