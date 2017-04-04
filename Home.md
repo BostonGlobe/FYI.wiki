@@ -18,9 +18,9 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Shape file data](shape-files)
 
 ## Tools
-* [Responsive table](responsive-table)
-* [Responsive bar chart](responsive-bar-chart)
-* [Responsive tile map](responsive-tile-map)
+* [Responsive table](http://russellgoldenberg.github.io/responsive-table-generator/)
+* [Responsive bar chart](http://russellgoldenberg.github.io/responsive-barchart-generator/)
+* [Responsive tile map](http://russellgoldenberg.github.io/responsive-grid-map-generator/)
 
 ## Ethos and Thoughts
 * [On tooling](on-tooling)
