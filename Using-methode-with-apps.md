@@ -161,4 +161,4 @@ When you fetched, you probably got an error that said something like `unexpected
 
 **I'm getting a parsing error when I try to push my apps project to prod**
 
-One of the most common issues with Methode is dumb quotes `' "` used in an alt tag. This will terminate your alt tag string prematurely, causing an error (which is usually only discovered when you try to push to dev and not in your local environment). Go in your Methode file, find the offending picture, and change the dumb quote to a smart quote `’ ”`
+One of the most common issues with Methode is dumb quotes `' "` used in an alt tag. This will terminate your alt tag string prematurely, causing an error (which is usually only discovered when you try to push to dev and not in your local environment). Go in your Methode file, find the offending picture's caption, and change the dumb quote to a smart quote `’ ”`
