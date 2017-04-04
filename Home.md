@@ -15,7 +15,7 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 ## Utilities and Libraries
 * [ai2html](ai2html)
 * [Image resizer](image-resizer)
-* [Shape file data](shape-file)
+* [Shape file data](shape-files)
 
 ## Tools
 
