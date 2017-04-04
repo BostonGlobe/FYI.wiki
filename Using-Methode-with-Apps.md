@@ -50,7 +50,7 @@ The file should appear in a results box on the right of your screen. To open it,
 ## Editing a file
 **Note:** If the file is open by someone else, it will be locked and only *readable* by you. You have to wait until that person is out of the file to edit. **Unless otherwise instructed, do NOT edit a file that is being prepared for print or a regular Globe article template.** You should only be [copying over that file](#copying-over-story-content) to your special apps file. Please review the [production workflow](#production-workflow) for instructions.
 
-With your file open, use the dropdown menu in the top left (just below the toolbar) that is oh-so-clearly labelled `--- None ---` and select BostonGlobe.com. This changes the *channel* you are on and give you more relevant options in your story view. **Be sure to click outside of the select dropdown before you scroll or you'll just change the channel.**
+With your file open, use the dropdown menu in the top left (just below the toolbar) that is oh-so-clearly labelled `--- None ---` and select `BostonGlobe.com`. This changes the *channel* you are on and give you more relevant options in your story view. **Be sure to click outside of the select dropdown before you scroll or you'll just change the channel.**
 
 In the top menu, go click `View > Tags`. This will make all relevant xml tags (paragraph separations, subheds, etc) visible to you.
 
@@ -69,9 +69,9 @@ To save the file, go to `File > Save` or use `cmd + s`. If you are fetching this
 ## Making a new story file
 To make a new story file, select `File > New > Story` from the Methode toolbar. A New Story dialog will appear.
 
-Select BostonGlobe.com from the channel dropdown. Then, select the section you'd like the story to live in. In the end, it doesn't really matter where it lives, but for organization purposes, try and slot it in the appropriate section.
+Select `BostonGlobe.com` from the channel dropdown. Then, select the section you'd like the story to live in. In the end, it doesn't really matter where it lives, but for organization purposes, try and slot it in the appropriate section.
 
-Make sure the `story.xml` option is selected in the Templates menu on the right. Then hit the `Create` button.
+Make sure the `story.xml` option is selected in the `Templates` menu on the right. Then hit the `Create` button.
 
 Name your file in the file name area (no need to add a description). The file extension should default to `xml`, but be sure to check that it's selected. Hit the `Save As` button and a new story file with dummy copy should open up.
 
@@ -82,9 +82,9 @@ Name your file in the file name area (no need to add a description). The file ex
 ## Copying over story content
 As noted in the [production workflow](#production-workflow), you should be copying over existing story content to your own special apps file. To do this, make sure you know where the original copy lives and that you've created a new file to transfer content.
 
-Open up the file with the original copy. Make sure the channel is set to BostonGlobe.com and that you're viewing tags. Scroll down to where the copy starts. Just before the first paragraph, there is an xml tag called `content`. Double-clicking that tag will select everything within the body (including any slotted photos). Copy this (`Edit > Copy` or `cmd + c`). **Be very careful not to muck with anything beyond copying in the original file.**
+Open up the file with the original copy. Make sure the channel is set to `BostonGlobe.com` and that you're viewing tags. Scroll down to where the copy starts. Just before the first paragraph, there is an xml tag called `content`. Double-clicking that tag will select everything within the body (including any slotted photos). Copy this (`Edit > Copy` or `cmd + c`). **Be very careful not to muck with anything beyond copying in the original file.**
 
-Open up your new file you made. Make sure the channel is set to BostonGlobe.com and that you're viewing tags. Go to the same area that you copied from in the original file. Double-click content and paste (`Edit > Paste` or `cmd + v`). Save your file so the changes can be reflected when you fetch to your local environment again.
+Open up your new file you made. Make sure the channel is set to `BostonGlobe.com` and that you're viewing tags. Go to the same area that you copied from in the original file. Double-click content and paste (`Edit > Paste` or `cmd + v`). Save your file so the changes can be reflected when you fetch to your local environment again.
 
 ![Copy file contents](http://i.imgur.com/ANHUhxk.gif)
 
