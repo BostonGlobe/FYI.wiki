@@ -1,6 +1,6 @@
 Need to pull in Methode content to your special standalone project? Have no fear! Our [apps generator](https://github.com/BostonGlobe/slush-globeapp) has the ability to easily fetch that content. However, you may find yourself needing to go into the actual Methode files to create, edit, or slot photos in with story content.
 
-Contents:
+#### Contents:
 - [When to use Methode](#when-to-use-methode)
 - [Accessing Methode](#accessing-methode)
 - [Searching for an existing file](#searching-for-an-existing-file)
@@ -12,6 +12,8 @@ Contents:
 - [Production workflow](#production-workflow): **a step-by-step on successful edit and development flow**
 - [Fetching methode in apps](#fetching-methode-in-apps)
 - [Troubleshooting](#troubleshooting)
+
+***
 
 ## When to use Methode
 Generally, we use Methode for long-forms and other special projects that are word-heavy and written like a traditional news article. It is also useful for straightforward photo essays. If your project only needs smaller chunks of organized content, use a [google doc with our fetch-google process](#). Here are some example projects that used Methode as a CMS:
