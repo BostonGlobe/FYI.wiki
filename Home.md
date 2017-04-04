@@ -2,12 +2,12 @@
 This is the Boston Globe Storytelling team's wiki. It includes documentation on processes, tips and tricks, and general team information. This is a _living document_ &mdash; updatable by anyone who has edit access to this github. If you would like to update or suggest additions/edits to this and do not have permissions to do so, please get in contact with [someone on the team](https://github.com/orgs/BostonGlobe/people).
 
 ## Team Process
-* Team members (Coming soon...)
+* Team members (Coming soon)
 * [Office hours](office-hours)
-* How we choose a project (Coming soon...)
-* Team meetings (Coming soon...)
-* Design review process (Coming soon...)
-* Code review process (Coming soon...)
+* How we choose a project (Coming soon)
+* Team meetings (Coming soon)
+* Design review process (Coming soon)
+* Code review process (Coming soon)
 
 ## Ethos and Thoughts
 * [On tooling](on-tooling)
@@ -31,7 +31,7 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Using Apps](using-apps)
 * [Using Methode with Apps](using-methode-with-apps)
 * [Using Google Docs with Apps](using-google-docs-with-apps)
-* Using the Big Article Template (Coming soon...)
+* Using the Big Article Template (Coming soon)
 * [Spreadsheet cron job](spreadsheet-cron-job)
 
 ## Utilities and Libraries
