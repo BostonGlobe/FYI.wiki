@@ -133,7 +133,7 @@ If you would like to move a photo, double-click the `inline photo` xml tag and c
 ***
 
 ## Fetching methode in apps
-To fetch [use the instructions in our apps readme](https://github.com/BostonGlobe/slush-globeapp/blob/master/templates/default/README.md#methode).
+To fetch, [use the instructions in our apps readme](https://github.com/BostonGlobe/slush-globeapp/blob/master/templates/default/README.md#methode).
 
 If you are unsure of your story's path, you can find it on the top of the toolbar of Methode when your story is open. The path for the below example would be `Boston/Content/Metro/Stories/just-testing-this.xml`
 
@@ -156,9 +156,9 @@ It's likely an error in the story xml. Make sure you've only copied over the sto
 
 When you fetched, you probably got an error that said something like `unexpected MIME type`. It is likely the image file name isn't correctly named. If there are any spaces or weird characters in the image file name, you'll need to rename the file name in Methode (or ask photo to do it).
 
-**Bad file name:** `refugees 24 inside(finalfile).jpg`
+* **Bad file name:** `refugees 24 inside(finalfile).jpg`
 
-**Good file name:** `refugees-24-inside-final.jpg`
+* **Good file name:** `refugees-24-inside-final.jpg`
 
 
 **I'm getting a parsing error when I try to push my apps project to prod**
