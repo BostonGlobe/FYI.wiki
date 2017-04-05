@@ -12,6 +12,7 @@
 * **[Appear-in](https://appear.in/):** Non-janky video chat 😊
 * **[Browserstack](www.browserstack.com):** Web app to test your site for browser compatibility. Ask for a Globe login.
 * **[Chartbeat](https://chartbeat.com/):** See real-time analytics on your page. Ask for Globe login.
+* **[Codepen](codepen.io):** Easily prototype code examples
 
 ## Desktop Apps
 * **[Giphy capture](https://giphy.com/apps/giphycapture):** Desktop app to easily make gifs from screen captures
@@ -19,3 +20,5 @@
 * **[Sublime Text](https://www.sublimetext.com/):** Text editor for code
 * **[Sketch](https://www.sketchapp.com/):** Robust design app for mock-ups. Ask for Globe credentials.
 * **[Alfred](https://www.alfredapp.com/):** Desktop task management
+* **[Spectacle](https://www.spectacleapp.com/):** App to snap windows into place with keyboard shortcuts
+* **[RStudio](https://www.rstudio.com/):** GUI to visualize and process R
