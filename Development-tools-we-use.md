@@ -1,0 +1,19 @@
+## Browser Extensions
+* **[Wave](http://wave.webaim.org/extension/):** Firefox/Chrome extension to evaluate web content for accessibility issues directly within your browser
+* **[Spectrum](https://chrome.google.com/webstore/detail/spectrum/ofclemegkcmilinpcimpjkfhjfgmhieb?hl=en):** Chrome extension to test your web page with different types of color vision deficiency
+* **[Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb?hl=en):** Chrome extension to audit a page for accessibility issues
+* **[Web Developer Tools](https://chrome.google.com/webstore/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm?hl=en-US):** Chrome extension that adds a toolbar to toggle various browser and DOM features
+* **[WebAIM](http://webaim.org/resources/contrastchecker/):** Check color contrast levels for accessibility
+* **[CORS](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi?hl=en):** Chrome extension that allows you to request any site with ajax from any source
+* **[JSON View](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en):** Validate and view (pretty) JSON docs in browser
+
+## Web Apps
+* **[Optimizilla](http://optimizilla.com/):** Image optimizer
+* **[Appear-in](https://appear.in/):** Non-janky video chat 😊
+* **[Browserstack](www.browserstack.com):** Web app to test your site for browser compatibility. Ask for a Globe login.
+* **[Chartbeat](https://chartbeat.com/):** See real-time analytics on your page. Ask for Globe login.
+
+## Desktop Apps
+* **[Giphy capture](https://giphy.com/apps/giphycapture):** Desktop app to easily make gifs from screen captures
+* **[Gif Rocket](http://www.gifrocket.com/):** Desktop app to turn a video into a gif
+* **[Sublime Text](https://www.sublimetext.com/):** Text editor for code
