@@ -1,0 +1,17 @@
+- Brainstorming
+- Goal-setting
+- Manifesto
+- Slack
+- Research
+- Wireframing/Prototyping
+- Design
+- Development
+- Hallway user testing
+- Tracking progress in Github
+- Testing with Browsersync
+- Ads/Circ
+- Social
+- Sign off
+- Copyedit
+- Browser testing
+- Meta content
