@@ -1,0 +1,1 @@
+Instructions for using the Big Article Template are [available on the Globe internal wiki](http://wiki.boston.com/display/Editorial/Big+Article+story+template).
