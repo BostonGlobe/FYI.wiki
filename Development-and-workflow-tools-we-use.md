@@ -17,3 +17,5 @@
 * **[Giphy capture](https://giphy.com/apps/giphycapture):** Desktop app to easily make gifs from screen captures
 * **[Gif Rocket](http://www.gifrocket.com/):** Desktop app to turn a video into a gif
 * **[Sublime Text](https://www.sublimetext.com/):** Text editor for code
+* **[Sketch](https://www.sketchapp.com/):** Robust design app for mock-ups. Ask for Globe credentials.
+* **[Alfred](https://www.alfredapp.com/):** Desktop task management
