@@ -9,9 +9,10 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * Design review process (Coming soon)
 * Code review process (Coming soon)
 
-## Ethos and Thoughts
+## Resources
 * [On tooling](on-tooling)
 * [Accessibility primer](accessibility-primer)
+* [Newssary: A newspaper term glossary](http://apps.bostonglobe.com/sandbox/newssary/)
 
 ## Best Practices
 * [UX/UI Guidelines](ux-ui-guidelines)
