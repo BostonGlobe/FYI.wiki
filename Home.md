@@ -32,7 +32,7 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Using Apps](using-apps)
 * [Using Methode with Apps](using-methode-with-apps)
 * [Using Google Docs with Apps](using-google-docs-with-apps)
-* Using the Big Article Template (Coming soon)
+* [Using the Big Article Template](using-the-big-article-template)
 * [Spreadsheet cron job](spreadsheet-cron-job)
 
 ## Utilities and Libraries
