@@ -16,7 +16,7 @@ Need to pull in Methode content to your special standalone project? Have no fear
 ***
 
 ## When to use Methode
-Generally, we use Methode for long-forms and other special projects that are word-heavy and written like a traditional news article. It is also useful for straightforward photo essays. If your project only needs smaller chunks of organized content, use a [google doc with our fetch-google process](using-a-google-doc-with-apps). Here are some example projects that used Methode as a CMS:
+Generally, we use Methode for long-forms and other special projects that are word-heavy and written like a traditional news article. It is also useful for straightforward photo essays. If your project only needs smaller chunks of organized content, use a [google doc with our fetch-google process](using-google-docs-with-apps). Here are some example projects that used Methode as a CMS:
 - [Clash in the name of care](https://apps.bostonglobe.com/spotlight/clash-in-the-name-of-care/story/)
 - [The life and times of Strider Wolf](https://apps.bostonglobe.com/graphics/2015/11/strider/)
 - [The desperate and the dead](https://apps.bostonglobe.com/spotlight/the-desperate-and-the-dead/series/police-confrontations)
