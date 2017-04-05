@@ -8,6 +8,7 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * Team meetings (Coming soon)
 * Design review process (Coming soon)
 * Code review process (Coming soon)
+* Project workflow (Coming soon)
 
 ## Resources
 * [On tooling](on-tooling)
