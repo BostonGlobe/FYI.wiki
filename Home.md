@@ -35,6 +35,7 @@ This is the Boston Globe Storytelling team's wiki. It includes documentation on 
 * [Using Google Docs with Apps](using-google-docs-with-apps)
 * [Using the Big Article Template](using-the-big-article-template)
 * [Spreadsheet cron job](spreadsheet-cron-job)
+* [Using responsive images](using-responsive-images)
 
 ## Utilities and Libraries
 * [Workflow and dev tools we use](workflow-and-dev-tools-we-use)
