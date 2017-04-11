@@ -5,31 +5,44 @@ If you aren't using Methode for images, here is a way to create optimized respon
 
 ``` brew install graphicsmagick ```
 
-### Setup
+### Bash Setup
 Store this function so you can use it from any directory:
 
-With fish shell, create a new function file (in `.config/fish/functions/image-resizer.fish`):
+* Open your `bashrc`: `open ~/.bashrc`
+* Paste the below function in that file:
 
 ```
-function image-resizer
-	set size $argv[1]
-	set output $argv[2]
-	mkdir $output
-	for i in *.jpg
-		set newfile $output/(basename $i .jpg)_$size.jpg
-	    gm convert -filter TRIANGLE -thumbnail $size -unsharp 0.25x0.25+8+0.065 -quality 75 -interlace Line -define jpeg:fancy-upsampling=false -strip $i $newfile
-	end
-	for i in *.png
-		set newfile $output/(basename $i .png)_$size.png
-	    gm convert -filter TRIANGLE -thumbnail $size -unsharp 0.25x0.25+8+0.065 -quality 75 -interlace Line -define jpeg:fancy-upsampling=false -strip $i $newfile
-	end
-	echo '-- images resized and optimized --'
-end
+img-resize() {
+	mkdir optimized
+	sizes=$@
+	for i in *.jpg; do
+		for size in $sizes; do
+			if [[ "$size" = placeholder ]]
+				then
+					placeholder=optimized/$(basename $i .jpg)_placeholder.jpg
+					gm convert -filter TRIANGLE -blur 40 -thumbnail 20 -unsharp 0.25x0.25+8+0.065 -quality 75 -interlace Line -define jpeg:fancy-upsampling=false -strip $i $placeholder
+			fi
+			if [[ "$size" =~ ^[0-9]+$ ]]
+				then
+					newfile=optimized/$(basename $i .jpg)_$size.jpg
+					touch $newfile
+					gm convert -filter TRIANGLE -thumbnail $size -unsharp 0.25x0.25+8+0.065 -quality 75 -interlace Line -define jpeg:fancy-upsampling=false -strip $i $newfile
+			fi
+		done
+		echo 'resizing image …'
+	done
+};
 ```
 
 ### Run
-``` image-resizer [size] [output directory] ```
+`cd` into your image directory. Currently this tool only parses `jpg` images. Images will output to a folder called `optimized`. Make sure your images are at least the resolution of the biggest size you'll be making.
 
-Navigate to the directory which contains all your images and run the command. For example:
+Run `img-resize [sizes]`
 
-``` image-resizer 1280 ../output ```
+e.g `img-resize 400 800 900` will output `filename_400.jpg`, `filename_800.jpg`, `filename_900.jpg`
+
+### Options
+Passing the `placeholder` will output a very low-quality blurred image (`filename_placeholder.jpg`). This file will work well with [lazysizes](https://afarkas.github.io/lazysizes/).
+
+### Using with Picturefill
+This tool is great for creating optimized responsive images for [picturefill](https://scottjehl.github.io/picturefill/). Use the [placeholder](#options) option when you make your images. If you have questions about how to use picturefill and lazysizes, consult the [Using Picturefill](using-picturefill) doc.
