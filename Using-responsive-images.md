@@ -9,7 +9,7 @@ If your project is photo-heavy, you may want to consider a responsive way of usi
 
 ## To setup with apps
 * Run `yarn add picturefill` and `yarn add lazysizes`
-* Import the libraries in `app.js`
+* Import the libraries by pasting the below in `app.js`
 ```
 import picturefill from 'picturefill'
 import lazysizes from 'lazysizes'
