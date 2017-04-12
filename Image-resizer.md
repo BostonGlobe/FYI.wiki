@@ -29,8 +29,9 @@ img-resize() {
 					gm convert -filter TRIANGLE -thumbnail $size -unsharp 0.25x0.25+8+0.065 -quality 75 -interlace Line -define jpeg:fancy-upsampling=false -strip $i $newfile
 			fi
 		done
-		echo 'resizing image …'
+		echo 'resizing image...'
 	done
+	echo ‘--- images resized ---'
 };
 ```
 
