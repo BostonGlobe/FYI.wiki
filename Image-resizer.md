@@ -37,7 +37,9 @@ img-resize() {
 ```
 
 ### Run
-`cd` into your image directory. Currently this tool only parses `jpg` images. Images will output to a folder called `optimized`. Make sure your images are at least the resolution of the biggest size you'll be making.
+`cd` into your image directory. Images will output to a folder called `optimized`. Make sure your images are at least the resolution of the biggest size you'll be making.
+
+**Note:** Currently this tool only parses `jpg` images.
 
 Run `img-resize [sizes]`
 
