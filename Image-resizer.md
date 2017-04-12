@@ -11,7 +11,7 @@ Store this function so you can use it from any directory:
 
 * Fire up terminal 🔥
 * Open your `bash_profile`: `open ~/.bash_profile`
-* If you store your functions in `bash_rc`, paste it in there instead.
+* If you store your functions in `bash_rc`, open that instead.
 * Paste the below function in that file:
 
 ```
