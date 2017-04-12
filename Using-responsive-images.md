@@ -17,7 +17,7 @@ import lazysizes from 'lazysizes'
 **Note:** If you are using apps and fetching from methode, your images and  HTML are automatically created. Be sure to follow the instructions in the [Apps README](https://github.com/BostonGlobe/slush-globeapp/blob/master/templates/default/README.md#methode-image-options) to make sure your images are resized properly. The above instructions on adding the libraries and including them in `app.js` are relevant, however.
 
 ## Create your images
-Use the [image-resizer](image-resizer) tool to make all of your image sizes.
+Use the [image-resizer](image-resizer) tool to make all of your image sizes. Be sure to pass the [placeholder](image-resizer#options) option.
 
 
 ## Write the HTML
