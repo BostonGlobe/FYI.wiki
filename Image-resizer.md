@@ -1,8 +1,8 @@
 If you aren't using Methode for images, here is a way to create optimized responsive images from command line.
 
 ### Requirements
-[Homebrew](https://brew.sh/)
-[GraphicsMagick](http://www.graphicsmagick.org)
+* [Homebrew](https://brew.sh/)
+* [GraphicsMagick](http://www.graphicsmagick.org)
 
 ``` brew install graphicsmagick ```
 
