@@ -31,7 +31,7 @@ img-resize() {
 		done
 		echo 'resizing image...'
 	done
-	echo ‘--- images resized ---'
+	echo '--- images resized ---'
 };
 ```
 
