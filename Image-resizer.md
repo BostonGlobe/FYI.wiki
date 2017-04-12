@@ -8,6 +8,7 @@ If you aren't using Methode for images, here is a way to create optimized respon
 ### Bash Setup
 Store this function so you can use it from any directory:
 
+* Fire up terminal 🔥
 * Open your `bashrc`: `open ~/.bashrc`
 * Paste the below function in that file:
 
