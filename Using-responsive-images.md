@@ -24,6 +24,7 @@ Use the [image-resizer](image-resizer) tool to make all of your image sizes.
 
 
 ## Write the HTML
+* **Note:** If you are using lazysizes, be sure to add the `lazyload` class to the `img` for your placeholder.
 ```
 <figure>
 	<picture>
