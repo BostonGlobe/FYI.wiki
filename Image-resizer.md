@@ -37,13 +37,13 @@ img-resize() {
 ```
 
 ### Run
-`cd` into your image directory. Images will output to a folder called `optimized`. Make sure your images are at least the resolution of the biggest size you'll be making.
+* `cd` into your image directory. Images will output to a folder called `optimized`. Make sure your images are at least the resolution of the biggest size you'll be making.
 
-**Note:** Currently this tool only parses `jpg` images.
-
-Run `img-resize [sizes]`
+* Run `img-resize [sizes]`
 
 e.g `img-resize 400 800 900` will output `filename_400.jpg`, `filename_800.jpg`, `filename_900.jpg`
+
+**Note:** Currently this tool only parses `jpg` images.
 
 ### Options
 Passing the `placeholder` arg will output a very low-quality blurred image (`filename_placeholder.jpg`). This file will work well with [lazysizes](https://afarkas.github.io/lazysizes/).
