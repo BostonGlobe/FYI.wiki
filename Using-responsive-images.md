@@ -35,7 +35,7 @@ Use the [image-resizer](image-resizer) tool to make all of your image sizes.
 		
 		<!--[if IE 9]></video><![endif]-->
 		<img class='lazyload' src='assets/[asset-path]/[filename]_placeholder.jpg' alt='[Alt tag]' />
-		</picture>
+	</picture>
 </figure>
 ```
 
@@ -50,6 +50,6 @@ e.g.
 		
 		<!--[if IE 9]></video><![endif]-->
 		<img class='lazyload' src='assets/methode/KOZEL_WALKER_002_apps_w_placeholder.jpg' data-srcset='assets/methode/KOZEL_WALKER_002_apps_w_placeholder.jpg' alt='Kozel straps her C-Braces on.' />
-		</picture>
+	</picture>
 </figure>
 ```
