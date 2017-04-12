@@ -10,7 +10,8 @@ If you aren't using Methode for images, here is a way to create optimized respon
 Store this function so you can use it from any directory:
 
 * Fire up terminal 🔥
-* Open your `bashrc`: `open ~/.bashrc`
+* Open your `bash_profile`: `open ~/.bash_profile`
+* If you store your functions in `bash_rc`, paste it in there instead.
 * Paste the below function in that file:
 
 ```
