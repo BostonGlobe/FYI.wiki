@@ -43,7 +43,7 @@ Run `img-resize [sizes]`
 e.g `img-resize 400 800 900` will output `filename_400.jpg`, `filename_800.jpg`, `filename_900.jpg`
 
 ### Options
-Passing the `placeholder` will output a very low-quality blurred image (`filename_placeholder.jpg`). This file will work well with [lazysizes](https://afarkas.github.io/lazysizes/).
+Passing the `placeholder` arg will output a very low-quality blurred image (`filename_placeholder.jpg`). This file will work well with [lazysizes](https://afarkas.github.io/lazysizes/).
 
 e.g. `img-resize 200 500 750 placeholder`
 
