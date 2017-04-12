@@ -45,5 +45,7 @@ e.g `img-resize 400 800 900` will output `filename_400.jpg`, `filename_800.jpg`,
 ### Options
 Passing the `placeholder` will output a very low-quality blurred image (`filename_placeholder.jpg`). This file will work well with [lazysizes](https://afarkas.github.io/lazysizes/).
 
+e.g. `img-resize 200 500 750 placeholder`
+
 ### Using with Picturefill
 This tool is great for creating optimized responsive images for [picturefill](https://scottjehl.github.io/picturefill/). Use the [placeholder](#options) option when you make your images. If you have questions about how to use picturefill and lazysizes, consult the [Using responsive images](using-responsive-images) doc.
