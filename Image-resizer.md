@@ -39,6 +39,8 @@ img-resize() {
 ```
 
 ### Run
+* **Note:** You may need to quit and restart terminal for the function to register if you're using it for the first time.
+
 * `cd` into your image directory. Images will output to a folder called `optimized`. **Make sure your images are at least the resolution of the biggest size you'll be making (i.e. don't try to make a big image from a smaller image).**
 
 * Run `img-resize [sizes]`
