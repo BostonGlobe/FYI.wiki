@@ -15,8 +15,10 @@
 [Twitter](https://twitter.com/teeceeBOS)
 
 
-## Mike Workman
+## Michael Workman
 *Designer*
+
+Michael is a designer who is learning how to translate his ideas into code. As a longtime news junkie, he believes that technology will lift journalism to new heights. 
 
 [Twitter](https://twitter.com/MichaelWorkman)
 
