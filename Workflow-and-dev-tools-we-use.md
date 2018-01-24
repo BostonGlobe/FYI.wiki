@@ -1,3 +1,8 @@
+## Apps
+* **[ArchieML](http://archieml.org/):** Structured text format we use to convert google docs into JSON
+* **[Stylus](http://stylus-lang.com/):** Pre-processed, dynamic stylesheet language that we compile into CSS
+* **[HandlebarsJS](http://handlebarsjs.com/):** Semantic HTML templating used on apps
+
 ## Browser Extensions
 * **[Wave](http://wave.webaim.org/extension/):** Firefox/Chrome extension to evaluate web content for accessibility issues directly within your browser
 * **[Spectrum](https://chrome.google.com/webstore/detail/spectrum/ofclemegkcmilinpcimpjkfhjfgmhieb?hl=en):** Chrome extension to test your web page with different types of color vision deficiency
