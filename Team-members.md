@@ -8,6 +8,7 @@
 *Newsroom developer*
 
 Saurabh Datar uses data and graphics to tell stories. He also works with reporters to produce interactive digital presentations, and builds tools and applications for the newsroom.
+
 [Twitter](https://twitter.com/ssdatar)
 
 
