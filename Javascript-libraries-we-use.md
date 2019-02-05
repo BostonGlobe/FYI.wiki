@@ -31,8 +31,8 @@
 * [NPM](https://www.npmjs.com/package/picturefill)
 
 ### Howler
-* [Github](https://www.npmjs.com/package/howler)
-* [NPM](https://github.com/goldfire/howler.js)
+* [Github](https://github.com/goldfire/howler.js)
+* [NPM](https://www.npmjs.com/package/howler)
 
 ### Pym
 * [Github](https://github.com/nprapps/pym.js)
