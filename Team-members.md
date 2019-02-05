@@ -30,9 +30,3 @@ Kevin is developer with interests in data and machine learning and how they appl
 *Infographics Designer*
 
 [Twitter](https://twitter.com/PatrickMGarvin)
-
-
-## Matt Karolian
-*Audience Engagement Director*
-
-[Twitter](https://twitter.com/mkarolian)
