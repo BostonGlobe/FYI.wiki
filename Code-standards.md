@@ -1,5 +1,5 @@
 ### Standards
-[We use Globe code standards](http://wiki.boston.com/pages/viewpage.action?pageId=28574614).
+We use a subset of Globe code standards i.e. Airbnb's base js standards (this basically excludes React). We use `eslint` to enforce it.
 
 ### General tips
 * Always start your project on github. Push to it often for visibility.
