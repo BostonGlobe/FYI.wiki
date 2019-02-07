@@ -10,7 +10,7 @@ We use a subset of Globe code standards i.e. Airbnb's base js standards (this ba
 
 * Review each other’s code
 
-* We prefer vanilla javascript to JQuery. Please only use it if absolutely necessary.
+* Say NO to jQuery! Vanilla javascript can accomplish most of what you'd want to do. We also have a bunch of [Dom helper functions](https://github.com/BostonGlobe/slush-globeapp/blob/master/templates/default/src/js/utils/dom.js) to help you accomplish these tasks. Here is an [example, sans jQuery](https://github.com/BostonGlobe/nr-apps-2019-sb-players/blob/master/src/js/groupRoster.js)
 
 ### Preprocessors
 * For HTML, we use [Handlebars](http://handlebarsjs.com/)
