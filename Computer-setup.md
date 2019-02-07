@@ -15,7 +15,7 @@ Check that it worked: `node -v` and `npm -v`
 `brew install yarn` 
 
 ### Text editors
-Use Sublime, Atom, VSCode, or whatever else you're comfortable with. We use EditorConfig to maintain consistency of spaces for different source files across different editors. You can download the EditorConfig plugin for your editor [from here](https://editorconfig.org/).
+Use Sublime, Atom, VSCode, or whatever else you're comfortable with. We use EditorConfig to maintain consistency of spaces for different source files across different editors. Our app template ships with the [config file](https://github.com/BostonGlobe/nr-apps-2020-candidates/blob/master/.editorconfig). So all you have to do is download the EditorConfig plugin for your editor [from here](https://editorconfig.org/).
 
 Breakdown:
 - **sudo** = ask for password, gives admin rights
