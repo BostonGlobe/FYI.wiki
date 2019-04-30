@@ -5,8 +5,6 @@ The Storytelling team holds office hours twice a week. Office hours are open to 
 * Every Thursday at 11:30am
 
 ### Where are office hours?
-Office hours are located in the storytelling meeting room. It's on the far side of the newsroom nextdoor to Mark Morrow's office.
-
 If no one is present in the meeting room and you'd like to pitch a story, find someone on the team. Our desks are located by news graphics across from Tonia Cowan's office. We promise we don't bite! And sometimes we have candy :)
 
 ### How should I prepare?
