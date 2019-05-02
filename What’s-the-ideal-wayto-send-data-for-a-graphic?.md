@@ -1,4 +1,4 @@
-A ranking of the ways to share source information, from “great” to “?!?!?!?!”
+A ranking of the ways to share source information, from “great” to “not usable”
 
 ## GREAT
 ### Spreadsheet, Google sheet, or CSV withtab-delimited numbers
@@ -24,7 +24,7 @@ This allows us to see the numbers, but someone would have to type the numbers in
 
 <br>
 
-## ?!?!?!?!
+## NOT USABLE
 ### Static image of chart with no numbers
 We can’t do anything at all with this, because we can’t chart something without any data.
 
