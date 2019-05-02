@@ -9,7 +9,7 @@ This is the Boston Globe Graphics/News team's wiki. It includes documentation on
 * Design review process (Coming soon)
 * Code review process (Coming soon)
 * Project workflow (Coming soon)
-* [What’s the ideal wayto send data for a graphic?](What’s-the-ideal-way%03to-send-data-for-a-graphic%3F)
+* [What’s the ideal way to send data for a graphic?](What’s-the-ideal-way%03to-send-data-for-a-graphic%3F)
 
 ## Resources
 * [On tooling](on-tooling)
