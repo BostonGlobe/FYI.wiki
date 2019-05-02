@@ -5,7 +5,7 @@ The Storytelling team holds office hours twice a week. Office hours are open to 
 * Every Thursday at 11:30am
 
 ### Where are office hours?
-If no one is present in the meeting room and you'd like to pitch a story, find someone on the team. Our desks are located by news graphics across from Tonia Cowan's office. We promise we don't bite! And sometimes we have candy :)
+If no one is present in the meeting room and you'd like to pitch a story, find someone on the team. We promise we don't bite! And sometimes we have candy :)
 
 ### How should I prepare?
 We prefer to start with an *idea*, though the more crystallized your pitch is the better. Good points to have ready are:
