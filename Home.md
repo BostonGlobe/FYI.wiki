@@ -47,7 +47,7 @@ This is the Boston Globe Graphics/News team's wiki. It includes documentation on
 * [Shape file data](shape-files)
 
 ## Tools
-* [Mapmaker](http://bostonglobe.com/mapmaker)
+* [Mapmaker](https://bostonglobe.com/mapmaker)
 * [Responsive table](http://russellgoldenberg.github.io/responsive-table-generator/)
 * [Responsive bar chart](http://russellgoldenberg.github.io/responsive-barchart-generator/)
 * [Responsive tile map](http://russellgoldenberg.github.io/responsive-grid-map-generator/)
