@@ -1,5 +1,5 @@
 ### Standards
-We use a subset of Globe code standards i.e. Airbnb's base js standards (this basically excludes React). We use `eslint` to enforce it.
+The Globe's dev team uses Airbnb's js code standards. We use a subset of it that excludes React. Enforcing is done through `eslint`.
 
 ### General tips
 * Always start your project on github. Push to it often for visibility.
