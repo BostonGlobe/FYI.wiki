@@ -11,20 +11,18 @@ This is the Boston Globe Graphics/News team's wiki. It includes documentation on
 * Code review process (Coming soon)
 * Project workflow (Coming soon)
 
-
-## Resources
-* [On tooling](on-tooling)
-* [Accessibility primer](accessibility-primer)
-* [Newssary: A newspaper term glossary](http://apps.bostonglobe.com/sandbox/newssary/)
-
 ## Best Practices
 * [UX/UI Guidelines](ux-ui-guidelines)
 * [Performance Guidelines](performance-guidelines)
 * [Accessibility Guidelines](accessibility-guidelines)
-* [Editorial/Process Guidelines](editorial-process-guidelines)
+* [Storytelling Process Guidelines](editorial-process-guidelines)
 * [GIF Guidelines](gif-guidelines)
 * [Code Standards](code-standards)
 * [Git workflow](git-workflow)
+
+## Resources
+* [Accessibility primer](accessibility-primer)
+* [Newssary: A newspaper term glossary](http://apps.bostonglobe.com/sandbox/newssary/)
 
 ## Tech setup and tips
 * [Apps permissions](apps-permissions)
@@ -33,7 +31,6 @@ This is the Boston Globe Graphics/News team's wiki. It includes documentation on
 
 ## How-to
 * [Using Apps](using-apps)
-* [Using Methode with Apps](using-methode-with-apps)
 * [Using Google Docs with Apps](using-google-docs-with-apps)
 * [Using the Big Article Template](using-the-big-article-template)
 * [Spreadsheet cron job](spreadsheet-cron-job)
